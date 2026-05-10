@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Formations</title>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<h3 class="text-white text-center">Admin</h3>
+
+<ul class="sidebar-menu">
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="users.html">Users</a></li>
+<li><a href="formations.html" class="active">Formations</a></li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<h2>Formations</h2>
+
+<button class="btn btn-primary mb-3" onclick="addFormation()">+ Ajouter</button>
+
+<div class="row" id="formationsList"></div>
+
+</main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

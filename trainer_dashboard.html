@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Formateur</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- DASHBOARD CONTAINER -->
+    <!-- ========================= -->
+
+    <div class="dashboard-container">
+
+        <!-- ========================= -->
+        <!-- SIDEBAR -->
+        <!-- ========================= -->
+
+        <aside class="sidebar">
+
+            <h3 class="text-white text-center mb-4">
+                Formateur
+            </h3>
+
+            <ul class="sidebar-menu">
+
+                <li>
+                    <a href="trainer-dashboard.html"
+                        class="active">
+                        📊 Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="attendance.html">
+                        ✅ Pointage
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reports.html">
+                        📑 Rapports
+                    </a>
+                </li>
+
+                <li>
+                    <a href="login.html">
+                        🚪 Déconnexion
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- ========================= -->
+        <!-- MAIN CONTENT -->
+        <!-- ========================= -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <div class="mb-4">
+
+                <h2>
+                    Bonjour Formateur 👋
+                </h2>
+
+                <p class="text-muted">
+                    Voici vos statistiques et sessions
+                </p>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- STATS -->
+            <!-- ========================= -->
+
+            <div class="row g-4">
+
+                <!-- CARD -->
+                <div class="col-md-4">
+
+                    <div class="card dashboard-card shadow border-0">
+
+                        <div class="card-body">
+
+                            <h5>
+                                Sessions
+                            </h5>
+
+                            <h2 id="trainerSessions">
+                                0
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+                <div class="col-md-4">
+
+                    <div class="card dashboard-card shadow border-0">
+
+                        <div class="card-body">
+
+                            <h5>
+                                Apprenants
+                            </h5>
+
+                            <h2 id="trainerStudents">
+                                0
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+                <div class="col-md-4">
+
+                    <div class="card dashboard-card shadow border-0">
+
+                        <div class="card-body">
+
+                            <h5>
+                                Présence Moyenne
+                            </h5>
+
+                            <h2>
+                                91%
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- SESSIONS TABLE -->
+            <!-- ========================= -->
+
+            <div class="card shadow border-0 mt-5">
+
+                <div class="card-body">
+
+                    <h4 class="mb-4">
+                        Mes Sessions
+                    </h4>
+
+                    <div class="table-responsive">
+
+                        <table class="table table-striped align-middle">
+
+                            <thead class="table-dark">
+
+                                <tr>
+
+                                    <th>
+                                        Formation
+                                    </th>
+
+                                    <th>
+                                        Date
+                                    </th>
+
+                                    <th>
+                                        Salle
+                                    </th>
+
+                                    <th>
+                                        Apprenants
+                                    </th>
+
+                                    <th>
+                                        Action
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="trainerTable">
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

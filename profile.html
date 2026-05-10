@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Mon Profil</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- DASHBOARD -->
+    <!-- ========================= -->
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h3 class="text-white text-center mb-4">
+                AssiduitéApp
+            </h3>
+
+            <ul class="sidebar-menu">
+
+                <li>
+                    <a href="dashboard.html">
+                        📊 Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="history.html">
+                        📅 Présences
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        📚 Formations
+                    </a>
+                </li>
+
+                <li>
+                    <a href="profile.html"
+                        class="active">
+                        👤 Profil
+                    </a>
+                </li>
+
+                <li>
+                    <a href="login.html">
+                        🚪 Déconnexion
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main-content">
+
+            <!-- TITLE -->
+            <div class="mb-4">
+
+                <h2>
+                    Mon Profil
+                </h2>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- ========================= -->
+                <!-- PROFILE CARD -->
+                <!-- ========================= -->
+
+                <div class="col-lg-4">
+
+                    <div class="card border-0 shadow">
+
+                        <div class="card-body text-center">
+
+                            <!-- AVATAR -->
+                            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                                id="avatarPreview"
+                                class="profile-avatar mb-3"
+                                alt="avatar">
+
+                            <!-- NAME -->
+                            <h4>
+                                Ahmed Ben Ali
+                            </h4>
+
+                            <p class="text-muted">
+                                Apprenant
+                            </p>
+
+                            <!-- BUTTON -->
+                            <label class="btn btn-primary">
+
+                                Changer photo
+
+                                <input type="file"
+                                    id="avatarInput"
+                                    hidden>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ========================= -->
+                <!-- FORM -->
+                <!-- ========================= -->
+
+                <div class="col-lg-8">
+
+                    <div class="card border-0 shadow">
+
+                        <div class="card-body">
+
+                            <!-- SUCCESS -->
+                            <div id="profileSuccess"
+                                class="alert alert-success d-none">
+
+                                Profil mis à jour avec succès !
+
+                            </div>
+
+                            <!-- FORM -->
+                            <form id="profileForm">
+
+                                <!-- NAME -->
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Nom complet
+                                    </label>
+
+                                    <input type="text"
+                                        id="profileName"
+                                        class="form-control"
+                                        value="Ahmed Ben Ali">
+
+                                </div>
+
+                                <!-- EMAIL -->
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Email
+                                    </label>
+
+                                    <input type="email"
+                                        id="profileEmail"
+                                        class="form-control"
+                                        value="ahmed@email.com">
+
+                                </div>
+
+                                <!-- PASSWORD -->
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Nouveau mot de passe
+                                    </label>
+
+                                    <input type="password"
+                                        id="profilePassword"
+                                        class="form-control"
+                                        placeholder="********">
+
+                                </div>
+
+                                <!-- BUTTON -->
+                                <button type="submit"
+                                    class="btn btn-primary">
+
+                                    Sauvegarder
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
